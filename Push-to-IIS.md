@@ -1,5 +1,8 @@
 ## How to push to IIS
-Here the steps, assuming you are using windows client, windows 7, 10 or… and not a windows server:
+Here is the steps, assuming you are using windows client, windows 7, 10 or… and not a windows server:
+
+***
+
 1. Open IIS and add an application under the Default Web Site.
 2. Make sure the Application pool assigned to the application is using .net version 4.
 3. Configure the application on your IIS to use windows authentication.
