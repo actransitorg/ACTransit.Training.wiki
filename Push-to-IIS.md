@@ -12,7 +12,7 @@ Here is the steps, assuming you are using windows client, windows 7, 10 or… an
 7. Open up your firewall to allow incoming traffic to port 80 (or 443 in case of SSL)
 8. Open up internet browser and browse to the application (http://[your ip]/[application name] )
 
-There are very many good documents explaining in details how to publish your asp.net web application into iis. Here are some:
-http://www.asp.net/mvc/overview/deployment/visual-studio-web-deployment/deploying-to-iis
-https://docs.asp.net/en/latest/publishing/iis.html
-https://docs.asp.net/en/latest/publishing/iis-with-msdeploy.html
+There are very many good documents explaining in details how to publish your asp.net web application into iis. Here are some: <br/>
+http://www.asp.net/mvc/overview/deployment/visual-studio-web-deployment/deploying-to-iis <br/>
+https://docs.asp.net/en/latest/publishing/iis.html <br/>
+https://docs.asp.net/en/latest/publishing/iis-with-msdeploy.html <br/>
