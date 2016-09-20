@@ -1,3 +1,3 @@
 Welcome to the ACTransit.Training wiki!
-## How to publish to IIS
+### How to publish to IIS
 
