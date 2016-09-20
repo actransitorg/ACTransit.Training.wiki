@@ -1,4 +1,4 @@
-## How to push to IIS
+## How to publish to IIS
 Here is the steps, assuming you are using windows client, windows 7, 10 or… and not a windows server:
 
 ***
